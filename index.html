@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Viviana Sinchiguano — Data Engineering & Advanced Analytics</title>
+  <meta name="description" content="Consultora estratégica en Data Engineering, Big Data, Business Intelligence e Inteligencia Artificial. Arquitecturas de datos escalables y modelos predictivos." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- ═══════════════════ NAV ═══════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="nav-logo">Viviana Sinchiguano<span class="dot"></span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#metodologia">Metodología</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#resultados">Resultados</a></li>
+        <li><a href="#stack">Tech Stack</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#contacto" class="nav-cta">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════ HERO ═══════════════════ -->
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-content fade-in">
+        <p class="hero-tag">Data Engineering · BI · AI</p>
+        <h1 class="hero-title">Viviana Sinchiguano</h1>
+        <p class="hero-headline">Data Engineering &amp; Advanced Analytics for Strategic Decision-Making.</p>
+        <p class="hero-sub">Construyo arquitecturas de datos escalables y modelos predictivos que transforman información en ventaja competitiva.</p>
+        <div class="hero-buttons">
+          <a href="#proyectos" class="btn btn-primary">Ver Proyectos</a>
+          <a href="#contacto" class="btn btn-secondary">Contacto</a>
+        </div>
+      </div>
+      <div class="hero-visual fade-in fade-delay">
+        <!-- SVG inline: Nodos abstractos -->
+        <svg class="hero-svg" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#6B4EFF;stop-opacity:.18" />
+              <stop offset="100%" style="stop-color:#F47C7C;stop-opacity:.10" />
+            </linearGradient>
+            <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#6B4EFF;stop-opacity:.35" />
+              <stop offset="100%" style="stop-color:#F47C7C;stop-opacity:.20" />
+            </linearGradient>
+          </defs>
+          <!-- Background circles -->
+          <circle cx="250" cy="250" r="200" fill="url(#grad1)" />
+          <circle cx="250" cy="250" r="140" fill="url(#grad2)" opacity=".4"/>
+          <!-- Connection lines -->
+          <g stroke="#6B4EFF" stroke-width="1.2" opacity=".25">
+            <line x1="160" y1="180" x2="250" y2="140"/>
+            <line x1="250" y1="140" x2="340" y2="180"/>
+            <line x1="340" y1="180" x2="320" y2="290"/>
+            <line x1="320" y1="290" x2="250" y2="340"/>
+            <line x1="250" y1="340" x2="180" y2="290"/>
+            <line x1="180" y1="290" x2="160" y2="180"/>
+            <line x1="250" y1="140" x2="250" y2="340"/>
+            <line x1="160" y1="180" x2="320" y2="290"/>
+            <line x1="340" y1="180" x2="180" y2="290"/>
+            <line x1="250" y1="250" x2="160" y2="180"/>
+            <line x1="250" y1="250" x2="340" y2="180"/>
+            <line x1="250" y1="250" x2="320" y2="290"/>
+            <line x1="250" y1="250" x2="180" y2="290"/>
+            <line x1="250" y1="250" x2="250" y2="140"/>
+            <line x1="250" y1="250" x2="250" y2="340"/>
+          </g>
+          <!-- Nodes -->
+          <g>
+            <circle cx="250" cy="250" r="10" fill="#6B4EFF" opacity=".9"/>
+            <circle cx="250" cy="140" r="7" fill="#6B4EFF" opacity=".7"/>
+            <circle cx="160" cy="180" r="6" fill="#F47C7C" opacity=".7"/>
+            <circle cx="340" cy="180" r="6" fill="#6B4EFF" opacity=".6"/>
+            <circle cx="320" cy="290" r="7" fill="#F47C7C" opacity=".6"/>
+            <circle cx="250" cy="340" r="6" fill="#6B4EFF" opacity=".7"/>
+            <circle cx="180" cy="290" r="5" fill="#F47C7C" opacity=".5"/>
+          </g>
+          <!-- Outer floating dots -->
+          <circle cx="120" cy="120" r="3" fill="#6B4EFF" opacity=".3" class="float-dot"/>
+          <circle cx="380" cy="130" r="4" fill="#F47C7C" opacity=".25" class="float-dot d2"/>
+          <circle cx="400" cy="360" r="3" fill="#6B4EFF" opacity=".2" class="float-dot d3"/>
+          <circle cx="100" cy="350" r="3.5" fill="#F47C7C" opacity=".2" class="float-dot d4"/>
+          <circle cx="300" cy="410" r="2.5" fill="#FFD166" opacity=".35" class="float-dot d5"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ METODOLOGÍA ═══════════════════ -->
+  <section class="section metodologia" id="metodologia">
+    <div class="container">
+      <p class="section-tag scroll-reveal">Proceso</p>
+      <h2 class="section-title scroll-reveal">Metodología</h2>
+      <p class="section-desc scroll-reveal">Un enfoque estructurado end-to-end: desde la captura del dato hasta la inteligencia accionable.</p>
+      <div class="metodo-grid">
+        <!-- Card 1 -->
+        <div class="metodo-card scroll-reveal">
+          <div class="metodo-icon">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="20" r="19" stroke="#6B4EFF" stroke-width="1.5" fill="none"/>
+              <path d="M12 26 L16 18 L20 22 L24 14 L28 20" stroke="#6B4EFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              <circle cx="12" cy="26" r="2" fill="#F47C7C"/>
+              <circle cx="28" cy="20" r="2" fill="#F47C7C"/>
+            </svg>
+          </div>
+          <h3>Data Collection</h3>
+          <p class="metodo-subtitle">Web Analytics</p>
+          <p>Diseño e implementación de estrategias de captura de datos multicanal con trazabilidad completa.</p>
+          <ul>
+            <li>Implementación de tracking avanzado (GA4, GTM, APIs)</li>
+            <li>Auditoría y calidad de datos</li>
+            <li>Diseño de esquemas de medición</li>
+            <li>Integración de fuentes heterogéneas</li>
+          </ul>
+        </div>
+        <!-- Card 2 -->
+        <div class="metodo-card scroll-reveal">
+          <div class="metodo-icon">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4" y="8" width="32" height="24" rx="3" stroke="#6B4EFF" stroke-width="1.5" fill="none"/>
+              <line x1="4" y1="16" x2="36" y2="16" stroke="#6B4EFF" stroke-width="1" opacity=".4"/>
+              <line x1="20" y1="16" x2="20" y2="32" stroke="#6B4EFF" stroke-width="1" opacity=".4"/>
+              <circle cx="12" cy="12" r="2" fill="#F47C7C"/>
+              <circle cx="28" cy="24" r="2" fill="#F47C7C"/>
+              <circle cx="12" cy="24" r="1.5" fill="#6B4EFF" opacity=".5"/>
+              <circle cx="28" cy="12" r="1.5" fill="#6B4EFF" opacity=".5"/>
+            </svg>
+          </div>
+          <h3>Data Architecture</h3>
+          <p class="metodo-subtitle">Big Data</p>
+          <p>Construcción de pipelines robustos y arquitecturas escalables sobre entornos cloud y on-premise.</p>
+          <ul>
+            <li>Data Lakes & Data Warehouses</li>
+            <li>ETL/ELT automatizados</li>
+            <li>Modelado dimensional y DataVault</li>
+            <li>Orquestación con Airflow / dbt</li>
+          </ul>
+        </div>
+        <!-- Card 3 -->
+        <div class="metodo-card scroll-reveal">
+          <div class="metodo-icon">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20 4 L36 14 L36 28 L20 38 L4 28 L4 14 Z" stroke="#6B4EFF" stroke-width="1.5" fill="none"/>
+              <circle cx="20" cy="20" r="6" stroke="#F47C7C" stroke-width="1.5" fill="none"/>
+              <circle cx="20" cy="20" r="2" fill="#6B4EFF"/>
+              <line x1="20" y1="14" x2="20" y2="8" stroke="#6B4EFF" stroke-width="1" opacity=".5"/>
+              <line x1="25" y1="23" x2="30" y2="26" stroke="#6B4EFF" stroke-width="1" opacity=".5"/>
+              <line x1="15" y1="23" x2="10" y2="26" stroke="#6B4EFF" stroke-width="1" opacity=".5"/>
+            </svg>
+          </div>
+          <h3>Data Intelligence</h3>
+          <p class="metodo-subtitle">IA & Advanced Analytics</p>
+          <p>Modelos predictivos, prescriptivos y sistemas de recomendación orientados a impacto empresarial.</p>
+          <ul>
+            <li>Machine Learning & Deep Learning</li>
+            <li>NLP & Computer Vision</li>
+            <li>Dashboards ejecutivos en tiempo real</li>
+            <li>Decisiones data-driven automatizadas</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ PROYECTOS ═══════════════════ -->
+  <section class="section proyectos" id="proyectos">
+    <div class="container">
+      <p class="section-tag scroll-reveal">Portafolio</p>
+      <h2 class="section-title scroll-reveal">Proyectos Destacados</h2>
+      <p class="section-desc scroll-reveal">Casos reales donde la ingeniería de datos generó impacto medible en organizaciones.</p>
+      <div class="proyectos-grid">
+        <!-- Proyecto 1 -->
+        <article class="proyecto-card scroll-reveal">
+          <div class="proyecto-img">
+            <svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="220" fill="#F3F0FF"/>
+              <rect x="20" y="20" width="160" height="80" rx="6" fill="#fff" stroke="#6B4EFF" stroke-width="1" opacity=".8"/>
+              <rect x="30" y="35" width="60" height="6" rx="3" fill="#6B4EFF" opacity=".3"/>
+              <rect x="30" y="48" width="100" height="4" rx="2" fill="#E0E0E0"/>
+              <rect x="30" y="58" width="80" height="4" rx="2" fill="#E0E0E0"/>
+              <rect x="30" y="72" width="40" height="16" rx="4" fill="#FFD166" opacity=".7"/>
+              <rect x="80" y="72" width="40" height="16" rx="4" fill="#F47C7C" opacity=".4"/>
+              <rect x="220" y="20" width="160" height="80" rx="6" fill="#fff" stroke="#6B4EFF" stroke-width="1" opacity=".6"/>
+              <rect x="235" y="35" width="50" height="50" rx="4" fill="#6B4EFF" opacity=".1"/>
+              <rect x="240" y="80" width="40" height="4" rx="2" fill="#6B4EFF" opacity=".15"/>
+              <rect x="295" y="35" width="4" height="50" rx="2" fill="#F47C7C" opacity=".5"/>
+              <rect x="305" y="45" width="4" height="40" rx="2" fill="#6B4EFF" opacity=".4"/>
+              <rect x="315" y="55" width="4" height="30" rx="2" fill="#FFD166" opacity=".6"/>
+              <rect x="325" y="40" width="4" height="45" rx="2" fill="#F47C7C" opacity=".3"/>
+              <rect x="335" y="50" width="4" height="35" rx="2" fill="#6B4EFF" opacity=".3"/>
+              <rect x="20" y="115" width="360" height="85" rx="6" fill="#fff" stroke="#6B4EFF" stroke-width="1" opacity=".5"/>
+              <rect x="35" y="130" width="80" height="5" rx="2" fill="#6B4EFF" opacity=".2"/>
+              <polyline points="35,180 75,165 115,170 155,150 195,155 235,140 275,145 315,130 355,135" fill="none" stroke="#6B4EFF" stroke-width="2" opacity=".5"/>
+              <polyline points="35,180 75,175 115,168 155,172 195,160 235,165 275,155 315,158 355,148" fill="none" stroke="#F47C7C" stroke-width="1.5" opacity=".4" stroke-dasharray="4 3"/>
+            </svg>
+            <div class="proyecto-overlay">
+              <a href="#" class="btn btn-small">Ver caso completo</a>
+            </div>
+          </div>
+          <div class="proyecto-body">
+            <span class="proyecto-industry">E-commerce / Retail</span>
+            <h3>Pipeline de Datos para Optimización de Conversión</h3>
+            <p><strong>Problema:</strong> Datos fragmentados en +8 fuentes sin trazabilidad ni gobernanza.</p>
+            <p><strong>Solución:</strong> Arquitectura Data Lakehouse con pipelines ETL automatizados en Airflow + modelos de atribución multicanal.</p>
+            <p><strong>Impacto:</strong> +28% tasa de conversión en 6 meses.</p>
+            <div class="proyecto-tags">
+              <span>Python</span><span>Airflow</span><span>BigQuery</span><span>dbt</span><span>Looker</span>
+            </div>
+          </div>
+        </article>
+        <!-- Proyecto 2 -->
+        <article class="proyecto-card scroll-reveal">
+          <div class="proyecto-img">
+            <svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="220" fill="#FFF5F5"/>
+              <rect x="20" y="20" width="170" height="180" rx="6" fill="#fff" stroke="#F47C7C" stroke-width="1" opacity=".7"/>
+              <circle cx="105" cy="100" r="55" fill="none" stroke="#6B4EFF" stroke-width="2" opacity=".3"/>
+              <path d="M105 45 A55 55 0 0 1 155 115" fill="#6B4EFF" opacity=".15"/>
+              <path d="M105 45 A55 55 0 0 0 65 130" fill="#F47C7C" opacity=".12"/>
+              <circle cx="105" cy="100" r="25" fill="#FAF9F9"/>
+              <text x="92" y="105" font-size="12" fill="#6B4EFF" font-family="Poppins" font-weight="600">83%</text>
+              <rect x="40" y="170" width="50" height="5" rx="2" fill="#E0E0E0"/>
+              <rect x="100" y="170" width="70" height="5" rx="2" fill="#E0E0E0"/>
+              <rect x="210" y="20" width="170" height="85" rx="6" fill="#fff" stroke="#6B4EFF" stroke-width="1" opacity=".5"/>
+              <rect x="225" y="35" width="60" height="5" rx="2" fill="#6B4EFF" opacity=".2"/>
+              <rect x="225" y="50" width="35" height="20" rx="3" fill="#FFD166" opacity=".5"/>
+              <rect x="270" y="50" width="35" height="20" rx="3" fill="#6B4EFF" opacity=".2"/>
+              <rect x="315" y="50" width="35" height="20" rx="3" fill="#F47C7C" opacity=".2"/>
+              <rect x="225" y="80" width="140" height="4" rx="2" fill="#E0E0E0"/>
+              <rect x="225" y="90" width="100" height="4" rx="2" fill="#E0E0E0"/>
+              <rect x="210" y="115" width="170" height="85" rx="6" fill="#fff" stroke="#F47C7C" stroke-width="1" opacity=".4"/>
+              <rect x="225" y="132" width="8" height="40" rx="2" fill="#6B4EFF" opacity=".4"/>
+              <rect x="245" y="142" width="8" height="30" rx="2" fill="#F47C7C" opacity=".35"/>
+              <rect x="265" y="126" width="8" height="46" rx="2" fill="#FFD166" opacity=".5"/>
+              <rect x="285" y="138" width="8" height="34" rx="2" fill="#6B4EFF" opacity=".3"/>
+              <rect x="305" y="148" width="8" height="24" rx="2" fill="#F47C7C" opacity=".3"/>
+              <rect x="325" y="132" width="8" height="40" rx="2" fill="#6B4EFF" opacity=".25"/>
+              <rect x="345" y="140" width="8" height="32" rx="2" fill="#FFD166" opacity=".35"/>
+            </svg>
+            <div class="proyecto-overlay">
+              <a href="#" class="btn btn-small">Ver caso completo</a>
+            </div>
+          </div>
+          <div class="proyecto-body">
+            <span class="proyecto-industry">Telecomunicaciones</span>
+            <h3>Modelo Predictivo de Churn con ML</h3>
+            <p><strong>Problema:</strong> Tasa de abandono del 22% sin capacidad de anticipación ni segmentación accionable.</p>
+            <p><strong>Solución:</strong> Modelo XGBoost + feature engineering sobre datos transaccionales y de comportamiento, integrado al CRM.</p>
+            <p><strong>Impacto:</strong> -17% Churn en el primer trimestre post-despliegue.</p>
+            <div class="proyecto-tags">
+              <span>Python</span><span>Scikit-learn</span><span>XGBoost</span><span>AWS</span><span>Power BI</span>
+            </div>
+          </div>
+        </article>
+        <!-- Proyecto 3 -->
+        <article class="proyecto-card scroll-reveal">
+          <div class="proyecto-img">
+            <svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+              <rect width="400" height="220" fill="#F8F6FF"/>
+              <rect x="20" y="20" width="360" height="50" rx="6" fill="#fff" stroke="#6B4EFF" stroke-width="1" opacity=".6"/>
+              <circle cx="50" cy="45" r="12" fill="#6B4EFF" opacity=".15"/>
+              <rect x="72" y="38" width="80" height="5" rx="2" fill="#6B4EFF" opacity=".2"/>
+              <rect x="72" y="48" width="50" height="4" rx="2" fill="#E0E0E0"/>
+              <rect x="280" y="35" width="80" height="22" rx="6" fill="#FFD166" opacity=".6"/>
+              <rect x="20" y="80" width="115" height="120" rx="6" fill="#fff" stroke="#6B4EFF" stroke-width="1" opacity=".5"/>
+              <rect x="35" y="95" width="50" height="5" rx="2" fill="#6B4EFF" opacity=".2"/>
+              <rect x="35" y="110" width="80" height="4" rx="2" fill="#E0E0E0"/>
+              <rect x="35" y="120" width="70" height="4" rx="2" fill="#E0E0E0"/>
+              <rect x="35" y="130" width="60" height="4" rx="2" fill="#E0E0E0"/>
+              <rect x="35" y="150" width="45" height="14" rx="4" fill="#6B4EFF" opacity=".15"/>
+              <rect x="35" y="170" width="45" height="14" rx="4" fill="#F47C7C" opacity=".15"/>
+              <rect x="145" y="80" width="115" height="120" rx="6" fill="#fff" stroke="#F47C7C" stroke-width="1" opacity=".4"/>
+              <rect x="160" y="95" width="50" height="5" rx="2" fill="#F47C7C" opacity=".2"/>
+              <polyline points="160,180 175,160 190,165 205,140 220,150 235,130 245,135" fill="none" stroke="#6B4EFF" stroke-width="1.8" opacity=".4"/>
+              <rect x="270" y="80" width="110" height="55" rx="6" fill="#fff" stroke="#6B4EFF" stroke-width="1" opacity=".4"/>
+              <text x="290" y="112" font-size="18" fill="#FFD166" font-family="Poppins" font-weight="700">40%</text>
+              <rect x="290" y="120" width="60" height="4" rx="2" fill="#E0E0E0"/>
+              <rect x="270" y="145" width="110" height="55" rx="6" fill="#fff" stroke="#F47C7C" stroke-width="1" opacity=".4"/>
+              <rect x="285" y="158" width="14" height="28" rx="3" fill="#6B4EFF" opacity=".3"/>
+              <rect x="305" y="165" width="14" height="21" rx="3" fill="#F47C7C" opacity=".3"/>
+              <rect x="325" y="155" width="14" height="31" rx="3" fill="#FFD166" opacity=".4"/>
+              <rect x="345" y="170" width="14" height="16" rx="3" fill="#6B4EFF" opacity=".2"/>
+            </svg>
+            <div class="proyecto-overlay">
+              <a href="#" class="btn btn-small">Ver caso completo</a>
+            </div>
+          </div>
+          <div class="proyecto-body">
+            <span class="proyecto-industry">Logística / Supply Chain</span>
+            <h3>Automatización de Reporting Operativo</h3>
+            <p><strong>Problema:</strong> Generación manual de 12 reportes semanales con alto margen de error y 20h/semana dedicadas.</p>
+            <p><strong>Solución:</strong> Orquestación automatizada con Airflow + dashboards en tiempo real en Tableau y alertas inteligentes.</p>
+            <p><strong>Impacto:</strong> 40% reducción de tiempo operativo. Reporting 100% automatizado.</p>
+            <div class="proyecto-tags">
+              <span>Python</span><span>Airflow</span><span>Snowflake</span><span>Tableau</span><span>SQL</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ RESULTADOS ═══════════════════ -->
+  <section class="section resultados" id="resultados">
+    <div class="container">
+      <p class="section-tag scroll-reveal">Impacto</p>
+      <h2 class="section-title scroll-reveal">Resultados Medibles</h2>
+      <p class="section-desc scroll-reveal">Métricas reales generadas a través de soluciones de ingeniería de datos y analytics avanzado.</p>
+      <div class="resultados-grid">
+        <div class="resultado-card scroll-reveal">
+          <span class="resultado-number">+28%</span>
+          <p class="resultado-label">Conversión</p>
+          <p class="resultado-detail">Optimización de funnel e-commerce mediante modelos de atribución multicanal.</p>
+        </div>
+        <div class="resultado-card scroll-reveal">
+          <span class="resultado-number">-17%</span>
+          <p class="resultado-label">Churn Rate</p>
+          <p class="resultado-detail">Predicción de abandono con ML sobre datos transaccionales y conductuales.</p>
+        </div>
+        <div class="resultado-card scroll-reveal">
+          <span class="resultado-number">40%</span>
+          <p class="resultado-label">Reducción Tiempo Operativo</p>
+          <p class="resultado-detail">Automatización end-to-end de procesos de reporting y alerta ejecutiva.</p>
+        </div>
+        <div class="resultado-card scroll-reveal">
+          <span class="resultado-number">100%</span>
+          <p class="resultado-label">Reporting Automatizado</p>
+          <p class="resultado-detail">De generación manual semanal a pipelines automatizados en tiempo real.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ STACK ═══════════════════ -->
+  <section class="section stack" id="stack">
+    <div class="container">
+      <p class="section-tag scroll-reveal">Herramientas</p>
+      <h2 class="section-title scroll-reveal">Stack Tecnológico</h2>
+      <p class="section-desc scroll-reveal">Tecnologías seleccionadas para cada capa de la cadena de valor del dato.</p>
+
+      <div class="stack-category scroll-reveal">
+        <h3 class="stack-cat-title">Analytics</h3>
+        <div class="stack-badges">
+          <span class="stack-badge" data-info="Visualización & Reporting">Power BI</span>
+          <span class="stack-badge" data-info="Dashboards interactivos">Tableau</span>
+          <span class="stack-badge" data-info="BI cloud-native Google">Looker</span>
+          <span class="stack-badge" data-info="Web analytics avanzado">Google Analytics 4</span>
+          <span class="stack-badge" data-info="Tag management">Google Tag Manager</span>
+          <span class="stack-badge" data-info="Análisis estadístico">Excel Advanced</span>
+        </div>
+      </div>
+
+      <div class="stack-category scroll-reveal">
+        <h3 class="stack-cat-title">Data & Big Data</h3>
+        <div class="stack-badges">
+          <span class="stack-badge" data-info="Consultas & modelado">SQL</span>
+          <span class="stack-badge" data-info="Automatización & ML">Python</span>
+          <span class="stack-badge" data-info="Big Data processing">Apache Spark</span>
+          <span class="stack-badge" data-info="Orquestación de pipelines">Apache Airflow</span>
+          <span class="stack-badge" data-info="Data warehouse cloud">Snowflake</span>
+          <span class="stack-badge" data-info="Data warehouse Google">BigQuery</span>
+          <span class="stack-badge" data-info="Transformación de datos">dbt</span>
+          <span class="stack-badge" data-info="Streaming de datos">Apache Kafka</span>
+        </div>
+      </div>
+
+      <div class="stack-category scroll-reveal">
+        <h3 class="stack-cat-title">IA / ML</h3>
+        <div class="stack-badges">
+          <span class="stack-badge" data-info="Machine Learning">Scikit-learn</span>
+          <span class="stack-badge" data-info="Deep Learning">TensorFlow</span>
+          <span class="stack-badge" data-info="Redes neuronales">PyTorch</span>
+          <span class="stack-badge" data-info="Gradient boosting">XGBoost</span>
+          <span class="stack-badge" data-info="Análisis de datos">Pandas</span>
+          <span class="stack-badge" data-info="Computación numérica">NumPy</span>
+          <span class="stack-badge" data-info="NLP avanzado">Hugging Face</span>
+        </div>
+      </div>
+
+      <div class="stack-category scroll-reveal">
+        <h3 class="stack-cat-title">Cloud</h3>
+        <div class="stack-badges">
+          <span class="stack-badge" data-info="Amazon Web Services">AWS</span>
+          <span class="stack-badge" data-info="Google Cloud Platform">GCP</span>
+          <span class="stack-badge" data-info="Microsoft Azure">Azure</span>
+          <span class="stack-badge" data-info="Contenedores">Docker</span>
+          <span class="stack-badge" data-info="Orquestación contenedores">Kubernetes</span>
+          <span class="stack-badge" data-info="Control de versiones">Git</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ SOBRE MÍ ═══════════════════ -->
+  <section class="section sobre-mi" id="sobre-mi">
+    <div class="container">
+      <div class="sobre-grid">
+        <div class="sobre-photo scroll-reveal">
+          <!-- Placeholder avatar -->
+          <div class="avatar-placeholder">
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="100" cy="100" r="98" fill="#F3F0FF" stroke="#6B4EFF" stroke-width="1.5"/>
+              <circle cx="100" cy="78" r="30" fill="#6B4EFF" opacity=".15"/>
+              <ellipse cx="100" cy="145" rx="45" ry="30" fill="#6B4EFF" opacity=".12"/>
+              <text x="100" y="105" text-anchor="middle" font-family="Poppins" font-weight="600" font-size="28" fill="#6B4EFF" opacity=".5">V</text>
+            </svg>
+          </div>
+        </div>
+        <div class="sobre-content scroll-reveal">
+          <p class="section-tag">Acerca de</p>
+          <h2 class="section-title text-left">Viviana Sinchiguano</h2>
+          <p class="sobre-text">Ingeniera especializada en <strong>Data Engineering, Business Intelligence y Advanced Analytics</strong>. Diseño arquitecturas de datos que convierten información dispersa en sistemas inteligentes orientados a la toma de decisiones estratégicas.</p>
+          <p class="sobre-text">Con experiencia en <strong>Big Data, Machine Learning e Inteligencia Artificial</strong>, mi enfoque combina rigor técnico con visión de negocio. Cada solución que construyo está pensada para generar impacto medible y ventaja competitiva sostenible.</p>
+          <div class="sobre-highlights">
+            <div class="sobre-highlight">
+              <span class="highlight-icon">◆</span>
+              <span>Data Engineering & Architecture</span>
+            </div>
+            <div class="sobre-highlight">
+              <span class="highlight-icon">◆</span>
+              <span>Business Intelligence & Big Data</span>
+            </div>
+            <div class="sobre-highlight">
+              <span class="highlight-icon">◆</span>
+              <span>Inteligencia Artificial & ML</span>
+            </div>
+            <div class="sobre-highlight">
+              <span class="highlight-icon">◆</span>
+              <span>Inglés C1 — Comunicación global</span>
+            </div>
+            <div class="sobre-highlight">
+              <span class="highlight-icon">◆</span>
+              <span>Orientación a impacto empresarial</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ CONTACTO ═══════════════════ -->
+  <section class="section contacto" id="contacto">
+    <div class="container">
+      <p class="section-tag scroll-reveal">Conectemos</p>
+      <h2 class="section-title scroll-reveal">Contacto</h2>
+      <p class="section-desc scroll-reveal">¿Tienes un proyecto de datos o necesitas consultoría estratégica? Hablemos.</p>
+
+      <div class="contacto-grid">
+        <div class="contacto-links scroll-reveal">
+          <a href="mailto:viviana@email.com" class="contacto-link">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,14 2,6"/></svg>
+            <span>viviana@email.com</span>
+          </a>
+          <a href="https://linkedin.com/in/viviana" target="_blank" rel="noopener" class="contacto-link">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            <span>LinkedIn</span>
+          </a>
+          <a href="https://github.com/viviana" target="_blank" rel="noopener" class="contacto-link">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            <span>GitHub</span>
+          </a>
+          <a href="https://kaggle.com/viviana" target="_blank" rel="noopener" class="contacto-link">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v18"/><path d="M6 12l6-6 6 9"/><path d="M15 9l3-6"/></svg>
+            <span>Kaggle</span>
+          </a>
+        </div>
+        <form class="contacto-form scroll-reveal" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="formName" placeholder="Nombre completo" required />
+          </div>
+          <div class="form-group">
+            <input type="email" id="formEmail" placeholder="Email" required />
+          </div>
+          <div class="form-group">
+            <textarea id="formMessage" rows="5" placeholder="Cuéntame sobre tu proyecto…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Enviar mensaje</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">Vivian Sinchiguanoa<span class="dot">.</span></p>
+      <p class="footer-copy">&copy; 2026 — Data Engineering & Advanced Analytics</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
